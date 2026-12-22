@@ -1,40 +1,29 @@
-<img src="./perfil/litoral.svg" width="100%" alt="Aaron Guerra Goldberg • Desenvolvimento full stack e design • Natal, RN">
+<img src="./perfil/litoral.svg" width="100%" alt="Aaron Goldberg • IFRN, Natal, Brasil • Análise e Desenvolvimento de Sistemas • Design">
 
 <p align="center">
-  <a href="mailto:aaron.guerra137@gmail.com"><b>E-mail</b></a>　·　
-  <a href="https://www.instagram.com/aaronggoldberg/"><b>Instagram</b></a>　·　
-  <a href="https://github.com/AaronGGoldberg?tab=repositories"><b>Todos os repositórios</b></a>
+  <a href="mailto:aaron.guerra137@gmail.com"><img src="https://img.shields.io/badge/Email-59329F?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="E-mail"></a>
+  <a href="https://www.instagram.com/aaronggoldberg/"><img src="https://img.shields.io/badge/Instagram-972F77?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="https://github.com/AaronGGoldberg?tab=repositories"><img src="https://img.shields.io/badge/Repos-204A65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositórios"></a>
 </p>
 
-Olá! Sou **Aaron**, estudante de Análise e Desenvolvimento de Sistemas no **IFRN, Campus Natal-Central**. Gosto de combinar design e programação para criar experiências que façam sentido no dia a dia, seja para encontrar uma comunidade de apoio ou guardar uma lembrança pessoal.
+<h3 align="center">✦ Projetos · Projects ✦</h3>
 
-## Projetos em destaque
+<a href="https://github.com/AaronGGoldberg/TeVejo"><img width="100%" src="./perfil/p0.svg" alt="TeVejo • Autismo, comunidades e inclusão"></a>
 
-### 🫂 [TeVejo](https://github.com/AaronGGoldberg/TeVejo) · Comunidade e inclusão
+<a href="https://github.com/AaronGGoldberg/NAVI"><img width="100%" src="./perfil/p1.svg" alt="NAVI • Diário com uma companheira virtual"></a>
 
-Uma plataforma para pessoas autistas, familiares, cuidadores e educadores. Quem chega em busca de orientação encontra **guias visuais e conteúdos revisados por curadores**. Quem quer compartilhar experiências pode conversar nas comunidades e participar de encontros.
+<a href="https://github.com/AaronGGoldberg/PDS-Flow"><img width="100%" src="./perfil/p2.svg" alt="PDS-Flow • Guia ágil para equipes de software"></a>
 
-### 🌙 [NAVI](https://github.com/AaronGGoldberg/NAVI) · Diário e memória pessoal
+<h3 align="center">⚡ Tecnologias · Tech stack</h3>
 
-Meu projeto de TCC em desenvolvimento. A NAVI é a companheira virtual do **Códice**, um diário em que você escolhe quais lembranças fazem parte das conversas com ela. Por exemplo, você pode contar que joga basquete aos sábados e manter o relato de uma partida só no diário. A personagem cresce ao longo do tempo e vive em uma cidade simulada.
-
-### 🌀 [PDS Flow](https://github.com/AaronGGoldberg/PDS-Flow) · Desenvolvimento em equipe
-
-Um guia para equipes que precisam organizar o trabalho desde a primeira conversa sobre requisitos até o acompanhamento do sistema publicado. Reúne práticas de **Scrum, Kanban e Extreme Programming (XP)** para explicar quem faz o quê, como uma tarefa avança e quando ela está pronta para entrega.
-
-## Tecnologias que já usei
-
-| Área | Linguagens e ferramentas |
-| :--- | :--- |
-| Interfaces web | TypeScript · Angular · PrimeNG · Tailwind CSS · HTML · CSS |
-| APIs e dados | Python · Django REST Framework · JavaScript · Node.js · Express · PostgreSQL |
-| Aplicativos | Dart · Flutter · Android Studio |
-| Testes e qualidade | Playwright · pytest · mutmut · Vitest |
-| Infraestrutura | Docker · GitHub Actions · Nginx · Kubernetes · Azure · AWS EC2 |
-| Programação | Java · C++ · Git · GitHub · VS Code |
+<p align="center">
+  <img width="440" src="https://skillicons.dev/icons?i=angular,ts,js,html,css,tailwind,flutter,dart&amp;theme=dark" alt="Angular, TypeScript, JavaScript, HTML, CSS, Tailwind, Flutter e Dart"><br>
+  <img width="440" src="https://skillicons.dev/icons?i=python,django,nodejs,express,postgres,java,cpp,git&amp;theme=dark" alt="Python, Django, Node.js, Express, PostgreSQL, Java, C++ e Git"><br>
+  <img width="440" src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions,azure,aws,androidstudio,vscode&amp;theme=dark" alt="Docker, Kubernetes, Nginx, GitHub Actions, Azure, AWS, Android Studio e VS Code">
+</p>
 
 <details>
-<summary><b>📚 Explore também meus estudos e outros projetos</b></summary>
+<summary><b>📚 Estudos · More projects</b></summary>
 
 <br>
 
@@ -49,7 +38,7 @@ Um guia para equipes que precisam organizar o trabalho desde a primeira conversa
 </details>
 
 <details>
-<summary><b>📈 Minha atividade no GitHub</b></summary>
+<summary><b>📈 Atividade · GitHub stats</b></summary>
 
 <br>
 

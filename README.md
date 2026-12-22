@@ -22,26 +22,11 @@
   <img width="440" src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions,azure,aws,androidstudio,vscode&amp;theme=dark" alt="Docker, Kubernetes, Nginx, GitHub Actions, Azure, AWS, Android Studio e VS Code">
 </p>
 
-<details>
-<summary><b>📚 Estudos · More projects</b></summary>
-
-<br>
-
-| O que estudei | Repositórios |
-| :--- | :--- |
-| Como organizar e buscar dados | [Algoritmos](https://github.com/AaronGGoldberg/Algoritmos) · [Estruturas de dados](https://github.com/AaronGGoldberg/Estrutura-de-Dados-Lineares) · [Inventário com tabela hash](https://github.com/RamonCout0/tabela-hash-inventario) |
-| Como desenhar e construir interfaces | [Web design](https://github.com/AaronGGoldberg/Web-Design) · [Interfaces ricas](https://github.com/AaronGGoldberg/Aplicacoes-com-Interfaces-Ricas) |
-| Como estruturar aplicações | [Orientação a objetos](https://github.com/AaronGGoldberg/Programas-Orientados-a-Objetos) · [Arquitetura de software](https://github.com/AaronGGoldberg/Arquitetura-de-Software) · [Desenvolvimento web](https://github.com/AaronGGoldberg/Desenvolvimento-de-Sistemas-Web) |
-| Como armazenar dados e integrar serviços | [Banco de dados](https://github.com/AaronGGoldberg/Banco-de-Dados) · [Sistemas distribuídos](https://github.com/AaronGGoldberg/Desenvolvimento-de-Sistemas-Distribuidos) |
-| Como avaliar a qualidade dos testes | [Teste de software](https://github.com/AaronGGoldberg/Teste-de-Software) |
-
-</details>
-
-<details>
-<summary><b>📈 Atividade · GitHub stats</b></summary>
-
-<br>
+<img width="100%" src="./perfil/atividade.svg" alt="📈 Atividade · GitHub stats">
 
 <a href="https://github.com/AaronGGoldberg?tab=overview"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AaronGGoldberg&amp;theme=tokyonight" alt="Histórico de contribuições de Aaron no GitHub"></a>
 
-</details>
+<p align="center">
+  <a href="https://github.com/AaronGGoldberg?tab=overview"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AaronGGoldberg&amp;theme=tokyonight" alt="Estatísticas gerais do GitHub"></a>
+  <a href="https://github.com/AaronGGoldberg?tab=repositories"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AaronGGoldberg&amp;theme=tokyonight" alt="Linguagens com mais commits"></a>
+</p>

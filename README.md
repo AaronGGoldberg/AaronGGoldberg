@@ -1,101 +1,58 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=5f15a9"/>
+<img src="./perfil/litoral.svg" width="100%" alt="Aaron Guerra Goldberg • Desenvolvimento full stack e design • Natal, RN">
 
-<div align="center">
-  <samp>
-    <b>
-    </b>
-      <br>
-      I´m Aaron Goldberg
-      <br>
-  </samp>
-</div>
-<!--<div align="center">
-  <p align="center"><img align="center" <img src="https://visit-counter.vercel.app/counter.png?page=AaronGGoldberg&s=40&c=8000ff&bg=00000000&no=2&ff=digi&tb=&ta=" alt="visits"> </p> 
-</div>-->
-      
-<br>
-<br>
-      
-<!--<div align="center">
-  <img src="https://imgur.com/ikYDOuo.gif](https://kr.pinterest.com/pin/pikachu--813462751445325032/](https://i.imgur.com/X7eXft8.mp4" width="300">
-</div>-->
+<p align="center">
+  <a href="mailto:aaron.guerra137@gmail.com"><b>E-mail</b></a>　·　
+  <a href="https://www.instagram.com/aaronggoldberg/"><b>Instagram</b></a>　·　
+  <a href="https://github.com/AaronGGoldberg?tab=repositories"><b>Todos os repositórios</b></a>
+</p>
 
-<div align="center" width="100%">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=5f15a9&width=900&size=21&center=true&lines=I+am+from+Brazil;I'm+a+student+of+Analysis+and+Systems+Development;I'm+also+a+Designer;Be+welcome!" alt="Typing SVG"/>
-</div>
+Olá! Sou **Aaron**, estudante de Análise e Desenvolvimento de Sistemas no **IFRN, Campus Natal-Central**. Gosto de combinar design e programação para criar experiências que façam sentido no dia a dia, seja para encontrar uma comunidade de apoio ou guardar uma lembrança pessoal.
 
-<br>
+## Projetos em destaque
 
-<details align="center">  
-  <summary>
-      <samp>
-        <b>More Info</b>
-      </samp>
-  </summary>
-  
-  <br>
+### 🫂 [TeVejo](https://github.com/AaronGGoldberg/TeVejo) · Comunidade e inclusão
 
-<div align="center">
-  <img
-    height=165
-    align="center"
-    alt="GitHub Stats"
-    src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AaronGGoldberg&theme=bear"
-  />
-    <br>
-    <br>
-  <img
-    height=165
-    align="center"
-    alt="Top Language"
-    src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AaronGGoldberg&theme=bear"
-  />
-  <br>
-  <br>
-  <img
-    align="center"
-    alt="Top Language"
-    src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=AaronGGoldberg&theme=bear"
-  />
-  <br>
-  <br>
+Uma plataforma para pessoas autistas, familiares, cuidadores e educadores. Quem chega em busca de orientação encontra **guias visuais e conteúdos revisados por curadores**. Quem quer compartilhar experiências pode conversar nas comunidades e participar de encontros.
 
-<div align="center" style="display: inline_block"><br>
- 
-  <!--<img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Git.svg" />-->
-  <!--<img width="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Java-Light.svg"/>-->
-  <!--<img width="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Godot-Dark.svg" />-->
-  <img width="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Python-Light.svg"/>
-  <img width="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/CPP.svg"/>
-  <img width="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/HTML.svg"/>
-  <img width="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/CSS.svg"/>
-  <!--<img width="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/GameMakerStudio.svg" />-->
-  
-</div>
+### 🌙 [NAVI](https://github.com/AaronGGoldberg/NAVI) · Diário e memória pessoal
+
+Meu projeto de TCC em desenvolvimento. A NAVI é a companheira virtual do **Códice**, um diário em que você escolhe quais lembranças fazem parte das conversas com ela. Por exemplo, você pode contar que joga basquete aos sábados e manter o relato de uma partida só no diário. A personagem cresce ao longo do tempo e vive em uma cidade simulada.
+
+### 🌀 [PDS Flow](https://github.com/AaronGGoldberg/PDS-Flow) · Desenvolvimento em equipe
+
+Um guia para equipes que precisam organizar o trabalho desde a primeira conversa sobre requisitos até o acompanhamento do sistema publicado. Reúne práticas de **Scrum, Kanban e Extreme Programming (XP)** para explicar quem faz o quê, como uma tarefa avança e quando ela está pronta para entrega.
+
+## Tecnologias que já usei
+
+| Área | Linguagens e ferramentas |
+| :--- | :--- |
+| Interfaces web | TypeScript · Angular · PrimeNG · Tailwind CSS · HTML · CSS |
+| APIs e dados | Python · Django REST Framework · JavaScript · Node.js · Express · PostgreSQL |
+| Aplicativos | Dart · Flutter · Android Studio |
+| Testes e qualidade | Playwright · pytest · mutmut · Vitest |
+| Infraestrutura | Docker · GitHub Actions · Nginx · Kubernetes · Azure · AWS EC2 |
+| Programação | Java · C++ · Git · GitHub · VS Code |
+
+<details>
+<summary><b>📚 Explore também meus estudos e outros projetos</b></summary>
 
 <br>
 
-##
-
-<div align="center">
-  <samp>
-    <b>
-      Contact me:
-    </b>
-  </samp>
-  <br>
-  <br>
-
-  [![Gmail](https://img.shields.io/badge/Gmail-2e3440?style=for-the-badge&logo=gmail&logoColor=fff)](mailto:aaron.guerra137@gmail.com)
-  [![Instagram](https://img.shields.io/badge/Instagram-2e3440?style=for-the-badge&logo=instagram&logoColor=fff)](https://www.instagram.com/aaronggoldberg/)
-  <!--[![Discord](https://img.shields.io/badge/Discord-2e3440?style=for-the-badge&logo=Discord&logoColor=fff)](https://discord.gg/qF9dw8u2xC)-->
-  
-</div>
-
+| O que estudei | Repositórios |
+| :--- | :--- |
+| Como organizar e buscar dados | [Algoritmos](https://github.com/AaronGGoldberg/Algoritmos) · [Estruturas de dados](https://github.com/AaronGGoldberg/Estrutura-de-Dados-Lineares) · [Inventário com tabela hash](https://github.com/RamonCout0/tabela-hash-inventario) |
+| Como desenhar e construir interfaces | [Web design](https://github.com/AaronGGoldberg/Web-Design) · [Interfaces ricas](https://github.com/AaronGGoldberg/Aplicacoes-com-Interfaces-Ricas) |
+| Como estruturar aplicações | [Orientação a objetos](https://github.com/AaronGGoldberg/Programas-Orientados-a-Objetos) · [Arquitetura de software](https://github.com/AaronGGoldberg/Arquitetura-de-Software) · [Desenvolvimento web](https://github.com/AaronGGoldberg/Desenvolvimento-de-Sistemas-Web) |
+| Como armazenar dados e integrar serviços | [Banco de dados](https://github.com/AaronGGoldberg/Banco-de-Dados) · [Sistemas distribuídos](https://github.com/AaronGGoldberg/Desenvolvimento-de-Sistemas-Distribuidos) |
+| Como avaliar a qualidade dos testes | [Teste de software](https://github.com/AaronGGoldberg/Teste-de-Software) |
 
 </details>
 
-<br>
+<details>
+<summary><b>📈 Minha atividade no GitHub</b></summary>
+
 <br>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=6fa3fa&height=100&section=footer"/>
+<a href="https://github.com/AaronGGoldberg?tab=overview"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AaronGGoldberg&amp;theme=tokyonight" alt="Histórico de contribuições de Aaron no GitHub"></a>
+
+</details>
